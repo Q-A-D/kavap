@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+   <!-- <script type="importmap">
+        {
+            "imports":{
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>-->
+ <script type="importmap">
+        {
+            "imports":{
+                "three": "./node_modules/three/build/three.module.js",
+                "three/addons/": "./node_modules/three/examples/jsm/",
+                "socket.io-client": "./node_modules/socket.io-client/dist/socket.io.esm.min.js"
+            }
+        }
+    </script> 
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
